@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shubham | Web Developer & Video Editor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWix+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8g3E6f6c5eR4Q8K/uxb9pt5TR1+t0NenQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <header class="navbar glass reveal" id="home">
+      <a class="logo" href="#home">Shubham</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <aside class="social-rail">
+    <a href="https://www.linkedin.com/in/shubham-kumar-680b8620b/" target="_blank" aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+
+    <a href="https://github.com/Velgol" target="_blank" aria-label="GitHub">
+        <i class="fa-brands fa-github"></i>
+    </a>
+
+    <a href="https://twitter.com/ig_velgol" target="_blank" aria-label="Twitter">
+        <i class="fa-brands fa-x-twitter"></i>
+    </a>
+
+    <a href="https://instagram.com/ig_velgol" target="_blank" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+</aside>
+
+    <main>
+      <section class="hero section">
+        <div class="hero-side left reveal">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Shubham</h1>
+         <a class="btn primary" href="resume.pdf" download target="_blank">
+  Download Resume
+</a>
+        </div>
+
+        <div class="hero-image reveal">
+          <div class="image-glow"></div>
+          <img src="shubham.png" alt="Shubham profile" />
+        </div>
+
+        <div class="hero-side right reveal">
+  <p class="eyebrow">Creative</p>
+  <h2><span id="typing"></span></h2>
+</div>
+      </section>
+
+      <section class="about section" id="about">
+        <h2 class="section-title reveal">About Us</h2>
+        <div class="about-grid">
+          <article class="about-text card reveal">
+            <h3>Passionate Creator</h3>
+            <p>
+              I am Shubham, a passionate Web Developer focused on creating modern,
+              responsive, and user-friendly web experiences using HTML, CSS, and
+              JavaScript.
+            </p>
+            <p>
+              I am also a creative Video Editor working on YouTube edits, reels,
+              and cinematic storytelling edits that engage and inspire audiences.
+            </p>
+          </article>
+
+          <article class="skills card reveal">
+            <div class="skill-item">
+              <div class="skill-head"><span>HTML</span><span>95%</span></div>
+              <div class="skill-bar"><span style="--value: 95%"></span></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-head"><span>CSS</span><span>92%</span></div>
+              <div class="skill-bar"><span style="--value: 92%"></span></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-head"><span>JavaScript</span><span>88%</span></div>
+              <div class="skill-bar"><span style="--value: 88%"></span></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-head"><span>Video Editing</span><span>94%</span></div>
+              <div class="skill-bar"><span style="--value: 94%"></span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects">
+        <h2 class="section-title reveal">My Projects</h2>
+        <div class="project-tabs reveal" role="tablist">
+          <button class="tab-btn active" data-tab="coding" role="tab">Coding Projects</button>
+          <button class="tab-btn" data-tab="video" role="tab">Video Projects</button>
+        </div>
+
+        <div class="tab-content active" id="coding">
+          <div class="project-grid">
+            <article class="project-card card reveal">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="E-commerce project" />
+              <div class="project-body">
+                <h3>E-Commerce Platform</h3>
+                <p>A modern shopping experience with cart, checkout, and analytics dashboard.</p>
+                <div class="project-actions">
+                  <a class="btn ghost" href="#">Live Demo</a>
+                  <a class="btn ghost" href="#">GitHub</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card card reveal">
+              <img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=900&q=80" alt="AI chat project" />
+              <div class="project-body">
+                <h3>AI Chat Application</h3>
+                <p>Real-time JavaScript chat app with smart suggestions and rich UI interactions.</p>
+                <div class="project-actions">
+                  <a class="btn ghost" href="#">Live Demo</a>
+                  <a class="btn ghost" href="#">GitHub</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card card reveal">
+              <img src="https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&fit=crop&w=900&q=80" alt="Portfolio project" />
+              <div class="project-body">
+                <h3>Portfolio Builder</h3>
+                <p>A drag-and-drop personal portfolio generator optimized for speed and SEO.</p>
+                <div class="project-actions">
+                  <a class="btn ghost" href="#">Live Demo</a>
+                  <a class="btn ghost" href="#">GitHub</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="tab-content" id="video">
+          <div class="video-grid">
+            <button class="video-thumb reveal" data-video="dQw4w9WgXcQ">
+              <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="YouTube edit" />
+              <span><i class="fa-solid fa-play"></i> YouTube Edit</span>
+            </button>
+            <button class="video-thumb reveal" data-video="ScMzIvxBSi4">
+              <img src="https://img.youtube.com/vi/ScMzIvxBSi4/hqdefault.jpg" alt="Reel edit" />
+              <span><i class="fa-solid fa-play"></i> Reel Edit</span>
+            </button>
+            <button class="video-thumb reveal" data-video="aqz-KE-bpKQ">
+              <img src="https://img.youtube.com/vi/aqz-KE-bpKQ/hqdefault.jpg" alt="Cinematic edit" />
+              <span><i class="fa-solid fa-play"></i> Cinematic Edit</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <h2 class="section-title reveal">Contact Us</h2>
+        <div class="contact-grid">
+          <div class="contact-info card reveal">
+            <h3>Let's work together</h3>
+            <p>Have a project in mind or just want to say hello? Reach out for collaborations and opportunities.</p>
+            <p><strong>Email:</strong> shubham.sbg77@gmail.com</p>
+            <p><strong>Phone:</strong> +91 99054 09983</p>
+          </div>
+
+          <form class="contact-form card reveal">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your Name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="Your Email" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Email: shubham.sbg77@gmail.com</p>
+      <p>Phone: +91 99054 09983</p>
+      <div class="footer-socials">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Instagram</a>
+      </div>
+    </footer>
+
+    <div class="video-modal" aria-hidden="true">
+      <div class="video-modal-content">
+        <button class="close-modal" aria-label="Close video"><i class="fa-solid fa-xmark"></i></button>
+        <iframe title="Video player" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
